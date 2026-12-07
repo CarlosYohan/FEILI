@@ -1,0 +1,41 @@
+<svg aria-label="almacen" focusable="false" role="img" viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg"><style>
+.linework{stroke:#171717;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.white{fill:#fff}.orange{fill:#e87726}.ink{fill:#171717}
+.none,.detail,.ribs,.on-ink{fill:none}
+.detail,.ribs,.on-ink{stroke-width:1.05}
+.ribs{stroke-opacity:.55}.on-ink{stroke:#fff}
+</style><defs><g class="linework" id="almacen">
+<polygon class="white" points="70 148 150 102 405 153 325 199"></polygon>
+<polygon class="white" points="70 148 325 199 325 333 70 282"></polygon>
+<polygon class="orange" points="325 199 405 153 405 287 325 333"></polygon>
+<polygon class="white" points="70 148 197 112.4 325 199"></polygon>
+<polygon class="ink" points="70 148 150 102 277 66.4 197 112.4"></polygon>
+<polygon class="white" points="197 112.4 277 66.4 405 153 325 199"></polygon>
+<polygon class="orange" points="197 112.4 277 66.4 288 73.6 208 119.6"></polygon>
+<path class="ribs" d="M226.6 115.78 L334.6 188.38"></path>
+<path class="ribs" d="M240.2 107.96 L348.2 180.56"></path>
+<path class="ribs" d="M253.8 100.14 L361.8 172.74"></path>
+<path class="ribs" d="M267.4 92.32 L375.4 164.92"></path>
+<path class="ribs" d="M281 84.5 L389 157.1"></path>
+<polygon class="orange" points="96 287.2 221 312.2 221 223.2 96 198.2"></polygon>
+<path class="detail" d="M100 278 L217 301.4"></path>
+<path class="detail" d="M100 266 L217 289.4"></path>
+<path class="detail" d="M100 254 L217 277.4"></path>
+<path class="detail" d="M100 242 L217 265.4"></path>
+<path class="detail" d="M100 230 L217 253.4"></path>
+<path class="detail" d="M100 218 L217 241.4"></path>
+<path class="detail" d="M100 206 L217 229.4"></path>
+<polygon class="white" points="247 317.4 297 327.4 297 257.4 247 247.4"></polygon>
+<polygon class="ink" points="255 280 289 286.8 289 264.8 255 258"></polygon>
+<path class="detail" d="M284 297.8 L291 299.2"></path>
+<polygon class="ink" points="178 155.6 217 163.4 217 149.4 178 141.6"></polygon>
+<path class="on-ink" d="M197 158.4 L197 146.4"></path>
+<polygon class="white" points="72 283.7 84 276.8 232 306.4 220 313.3"></polygon>
+<polygon class="ink" points="72 283.7 220 313.3 220 321.3 72 291.7"></polygon>
+<polygon class="ink" points="220 313.3 232 306.4 232 314.4 220 321.3"></polygon>
+<polygon class="white" points="337.8 234.64 351.4 226.82 351.4 204.82 337.8 212.64"></polygon>
+<polygon class="white" points="360.2 221.76 373.8 213.94 373.8 191.94 360.2 199.76"></polygon>
+<polygon class="white" points="382.6 208.88 396.2 201.06 396.2 179.06 382.6 186.88"></polygon>
+<path class="detail" d="M331.4 314.32 L399.4 275.22"></path>
+<path class="detail" d="M331.4 259.32 L399.4 220.22"></path>
+</g></defs><use href="#almacen"></use></svg>

@@ -1,0 +1,339 @@
+/* ============================================================
+   FEILI · Capa de scrollytelling moderna (2026)
+   Revelaciones progresivas, profundidad y narrativa por scroll.
+   Respeta prefers-reduced-motion.
+   ============================================================ */
+
+/* --- Variables de movimiento --- */
+:root {
+  --reveal-duration: .85s;
+  --reveal-ease: cubic-bezier(.16, 1, .3, 1);
+  --reveal-distance: 2.4rem;
+  --depth-soft: 0 1.2rem 2.8rem rgba(20, 28, 24, .06);
+  --depth-lift: 0 1.8rem 3.6rem rgba(20, 28, 24, .09);
+}
+
+/* --- Revelación base (Intersection Observer) --- */
+.has-js .reveal {
+  opacity: 0;
+  transform: translateY(var(--reveal-distance));
+  transition:
+    opacity var(--reveal-duration) var(--reveal-ease),
+    transform var(--reveal-duration) var(--reveal-ease);
+  will-change: opacity, transform;
+}
+
+.has-js .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Variantes de timing para secuencias */
+.reveal-delay-1 { transition-delay: .08s; }
+.reveal-delay-2 { transition-delay: .16s; }
+.reveal-delay-3 { transition-delay: .24s; }
+.reveal-delay-4 { transition-delay: .32s; }
+
+/* Desde la izquierda / derecha (para paneles narrativos) */
+.has-js .reveal-left {
+  opacity: 0;
+  transform: translateX(-1.8rem);
+  transition:
+    opacity var(--reveal-duration) var(--reveal-ease),
+    transform var(--reveal-duration) var(--reveal-ease);
+}
+.has-js .reveal-left.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.has-js .reveal-right {
+  opacity: 0;
+  transform: translateX(1.8rem);
+  transition:
+    opacity var(--reveal-duration) var(--reveal-ease),
+    transform var(--reveal-duration) var(--reveal-ease);
+}
+.has-js .reveal-right.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.has-js .reveal-scale {
+  opacity: 0;
+  transform: scale(.96) translateY(1.2rem);
+  transition:
+    opacity var(--reveal-duration) var(--reveal-ease),
+    transform var(--reveal-duration) var(--reveal-ease);
+}
+.has-js .reveal-scale.is-visible {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+/* --- Hero: profundidad y respuesta al scroll --- */
+.portada {
+  position: relative;
+  overflow: clip;
+}
+
+.portada .mast-copy {
+  transition: transform .6s var(--reveal-ease), opacity .6s ease;
+}
+
+/* Contenedores del hero ganan más vida con el progreso */
+.has-js .carga-plate {
+  --progreso: 0;
+  transition: transform .15s linear;
+}
+
+.has-js .cargas-hero {
+  transform:
+    translate3d(0, calc(var(--progreso, 0) * -18px), 0)
+    scale(calc(1 + var(--progreso, 0) * .02));
+  transform-origin: 70% 55%;
+  transition: transform .12s linear;
+}
+
+/* Línea de ruta China → Cuba más expresiva */
+.route-drawing path {
+  transition: stroke-dashoffset .9s var(--reveal-ease), opacity .5s ease;
+}
+
+/* --- Secciones con más aire y jerarquía narrativa --- */
+.sector-editorial,
+.guia-area,
+.vias,
+.casework,
+.cta-band {
+  position: relative;
+}
+
+/* Separadores sutiles que refuerzan el ritmo de lectura */
+.sector-editorial::before,
+.guia-area::before,
+.vias::before {
+  content: "";
+  position: absolute;
+  left: var(--pad);
+  right: var(--pad);
+  top: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--rule) 18%, var(--rule) 82%, transparent);
+  opacity: .7;
+  pointer-events: none;
+}
+
+/* --- Visor de sector: más presencia --- */
+.visor-sector {
+  transition: box-shadow .4s var(--reveal-ease);
+}
+
+.visor-sector:hover {
+  box-shadow: var(--depth-soft);
+}
+
+.foto-sector {
+  border-radius: .35rem;
+  overflow: hidden;
+  transition: transform .5s var(--reveal-ease);
+}
+
+.sector-editorial:hover .foto-sector {
+  transform: scale(1.01);
+}
+
+/* --- Guía: tarjeta con más profundidad --- */
+.hoja-guia {
+  box-shadow: var(--depth-soft);
+  transition: box-shadow .35s ease, transform .35s var(--reveal-ease);
+}
+
+.hoja-guia:focus-within {
+  box-shadow: var(--depth-lift);
+}
+
+/* --- Vías de suministro: cards con lift --- */
+.vias-grid > article {
+  transition: transform .35s var(--reveal-ease), box-shadow .35s ease, border-color .25s ease;
+}
+
+.vias-grid > article:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--depth-soft);
+}
+
+/* --- Casework (scrollytelling principal): refinamientos --- */
+.casework {
+  /* Mantiene el fondo oscuro pero con un poco más de atmósfera */
+  background:
+    radial-gradient(ellipse 80% 50% at 70% 20%, #32342f 0%, transparent 55%),
+    var(--case-bg, #272825);
+}
+
+.case-intro h2 em {
+  background: linear-gradient(120deg, #ffb070, #ea6304 55%, #c24a00);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Indicador de capítulo más legible */
+.case-nav a {
+  position: relative;
+  transition: color .25s ease, background .25s ease;
+}
+
+.case-nav a[aria-current="true"]::after,
+.case-nav a.is-active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--orange);
+  transform-origin: left;
+  animation: case-underline .45s var(--reveal-ease) both;
+}
+
+@keyframes case-underline {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+/* Hojas del case: transición de borde más suave */
+.case-window {
+  --sheet-edge: 100%;
+  --edge-alpha: 0;
+}
+
+/* --- CTA final: más peso visual --- */
+.cta-band {
+  background:
+    linear-gradient(135deg, #ea6304 0%, #d45500 48%, #b84400 100%);
+  color: #1a120c;
+}
+
+.cta-band h2 {
+  color: #1a120c;
+  letter-spacing: -.04em;
+}
+
+.cta-band .button-ink {
+  background: #1a120c;
+  color: #fff;
+  border-color: transparent;
+}
+
+.cta-band .button-ink:hover {
+  background: #2a2018;
+  transform: translateY(-1px);
+}
+
+/* --- Reading line más expresiva --- */
+.reading-line {
+  height: 2.5px;
+  background: linear-gradient(90deg, #ea6304, #ff9a41);
+  box-shadow: 0 0 8px rgba(234, 99, 4, .35);
+}
+
+/* --- Tipografía editorial más marcada en titulares clave --- */
+.sector-editorial h2 em,
+.guia-area h2 em,
+.vias h2 em,
+.casework h2 em {
+  font-family: "Noto Serif Display", Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* --- Micro-interacciones en botones y links --- */
+.button {
+  transition:
+    background .2s ease,
+    color .2s ease,
+    border-color .2s ease,
+    transform .2s var(--reveal-ease),
+    box-shadow .25s ease;
+}
+
+.button-orange:hover {
+  box-shadow: 0 .45rem 1.1rem rgba(234, 99, 4, .28);
+  transform: translateY(-1px);
+}
+
+.link-tinta {
+  position: relative;
+  transition: color .2s ease;
+}
+
+.link-tinta::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -.05em;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(1);
+  transform-origin: left;
+  transition: transform .3s var(--reveal-ease);
+}
+
+.link-tinta:hover::after {
+  transform: scaleX(.35);
+}
+
+/* --- Sticky header refinement --- */
+.site-header {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, .92);
+  transition: box-shadow .3s ease, background .3s ease;
+}
+
+.site-header.is-scrolled {
+  box-shadow: 0 1px 0 rgba(0,0,0,.06), 0 4px 18px rgba(20, 28, 24, .04);
+}
+
+/* --- Accesibilidad: reduced motion --- */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-left,
+  .reveal-right,
+  .reveal-scale {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .has-js .cargas-hero,
+  .foto-sector,
+  .vias-grid > article,
+  .hoja-guia,
+  .button {
+    transition: none !important;
+    transform: none !important;
+  }
+
+  .case-nav a[aria-current="true"]::after,
+  .case-nav a.is-active::after {
+    animation: none;
+  }
+}
+
+/* --- Móvil: distancia de reveal más corta --- */
+@media (max-width: 760px) {
+  :root {
+    --reveal-distance: 1.4rem;
+  }
+
+  .reveal-left,
+  .reveal-right {
+    transform: translateY(1.2rem);
+  }
+  .reveal-left.is-visible,
+  .reveal-right.is-visible {
+    transform: translateY(0);
+  }
+}

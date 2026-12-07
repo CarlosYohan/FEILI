@@ -1,0 +1,2 @@
+﻿id,nombre,categoria,codigo,descripcion,imagen,precio,moneda,unidad,disponible,destacado,paginaFuente,activo,notas
+P99-01,Ejemplo de producto nuevo,Ferretería,EJ-001,Texto libre que verá el cliente en la ficha del producto.,assets/products/p02-02.webp,12.50,USD,unidad,consultar,no,99,si,Solo uso interno; no se muestra en la web

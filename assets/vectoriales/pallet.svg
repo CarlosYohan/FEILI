@@ -1,0 +1,24 @@
+<svg aria-label="pallet" focusable="false" role="img" viewBox="-25 -80 335 178" xmlns="http://www.w3.org/2000/svg"><style>
+.linework{stroke:#171717;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.white{fill:var(--light-fill,#fff)}
+.orange{fill:var(--orange-fill,#e87726)}
+.ink{fill:#171717}
+.none,.detail,.ribs,.on-ink{fill:none}
+.detail,.ribs,.on-ink{stroke-width:1.1}
+.ribs{stroke:var(--rib-color,#171717);stroke-opacity:var(--rib-opacity,.5)}
+.on-ink{stroke:white;stroke-opacity:.72}
+.slat{fill:var(--pallet-slat,#fff);stroke:var(--pallet-slat-stroke,#171717);stroke-width:var(--pallet-slat-width,1.8)}
+.pallet-dark{--light-fill:#171717;--orange-fill:#fff;--pallet-slat:#171717;--pallet-slat-stroke:#fff;--pallet-slat-width:1}
+.container-white{--orange-fill:#fff;--light-fill:#e87726}
+.small-container{stroke-width:1.5}
+.cargo-orange{--cargo:#e87726;--cargo-top:#fff;--cargo-end:#e87726}
+.cargo-white{--cargo:#fff;--cargo-top:#fff;--cargo-end:#fff}
+.cargo-black{--cargo:#171717;--cargo-top:#171717;--cargo-end:#fff;--rib-color:#fff;--rib-opacity:.65}
+.cargo-face{fill:var(--cargo)}.cargo-top{fill:var(--cargo-top)}.cargo-end{fill:var(--cargo-end)}
+</style><defs><g class="linework" id="pallet">
+<path class="white" d="M0 0 90-52 278-12 188 40Z"></path>
+<path class="orange" d="m0 0 188 40v27L0 27Z"></path>
+<path class="white" d="m188 40 90-52v27l-90 52Z"></path>
+<path class="ink" d="m17 11 55 12v15L17 26Zm78 16 55 12v15L95 42Zm105 15 25-14v14l-25 15Zm40-23 25-14v14l-25 14Z"></path>
+<path class="slat" d="M0 0l90-52 23 5-90 52Z"></path><path class="slat" d="M33 7l90-52 23 5-90 52Z"></path><path class="slat" d="M66 14l90-52 23 5-90 52Z"></path><path class="slat" d="M99 21l90-52 23 5-90 52Z"></path><path class="slat" d="M132 28l90-52 23 5-90 52Z"></path><path class="slat" d="M165 35l90-52 23 5-90 52Z"></path>
+</g></defs><use class="pallet-dark" href="#pallet"></use></svg>

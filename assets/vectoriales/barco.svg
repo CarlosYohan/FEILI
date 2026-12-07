@@ -1,0 +1,62 @@
+<svg aria-label="barco" focusable="false" role="img" viewBox="0 0 930 490" xmlns="http://www.w3.org/2000/svg"><style>
+.linework{stroke:#171717;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.white{fill:var(--light-fill,#fff)}
+.orange{fill:var(--orange-fill,#e87726)}
+.ink{fill:#171717}
+.none,.detail,.ribs,.on-ink{fill:none}
+.detail,.ribs,.on-ink{stroke-width:1.1}
+.ribs{stroke:var(--rib-color,#171717);stroke-opacity:var(--rib-opacity,.5)}
+.on-ink{stroke:white;stroke-opacity:.72}
+.slat{fill:var(--pallet-slat,#fff);stroke:var(--pallet-slat-stroke,#171717);stroke-width:var(--pallet-slat-width,1.8)}
+.pallet-dark{--light-fill:#171717;--orange-fill:#fff;--pallet-slat:#171717;--pallet-slat-stroke:#fff;--pallet-slat-width:1}
+.container-white{--orange-fill:#fff;--light-fill:#e87726}
+.small-container{stroke-width:1.5}
+.cargo-orange{--cargo:#e87726;--cargo-top:#fff;--cargo-end:#e87726}
+.cargo-white{--cargo:#fff;--cargo-top:#fff;--cargo-end:#fff}
+.cargo-black{--cargo:#171717;--cargo-top:#171717;--cargo-end:#fff;--rib-color:#fff;--rib-opacity:.65}
+.cargo-face{fill:var(--cargo)}.cargo-top{fill:var(--cargo-top)}.cargo-end{fill:var(--cargo-end)}
+</style><defs><g class="linework small-container" id="contenedor-barco">
+<path class="cargo-top" d="m0 0 50-29 126 26-50 29Z"></path>
+<path class="cargo-face" d="m0 0 126 26v61L0 61Z"></path>
+<path class="cargo-end" d="m126 26 50-29v61l-50 29Z"></path>
+<g class="ribs"><path d="M10 9.1v47"></path><path d="M23 11.7v47"></path><path d="M36 14.4v47"></path><path d="M49 17.1v47"></path><path d="M62 19.8v47"></path><path d="M75 22.4v47"></path><path d="M88 25.1v47"></path><path d="M101 27.8v47"></path><path d="M114 30.5v47"></path></g>
+<path class="detail" d="m135 28 32-18v43l-32 18Zm16-9v43"></path>
+</g><g class="linework" id="barco">
+<!-- Casco y cubierta: trazados editables, sin imágenes. -->
+<path class="ink" d="M30 240 800 418 900 360l-22 63q-20 29-84 55L72 309Q42 291 30 240Z"></path>
+<path class="white" d="m30 240 110-63 670 140q52 11 90 43l-100 58Z"></path>
+<path class="orange" d="m40 270 751 173q58-27 98-57l-11 37q-20 29-84 55L72 309q-21-13-32-39Z"></path>
+<path class="detail on-ink" d="m83 272 659 152m-655-37 37 9m10-7 37 9m10-7 37 9"></path>
+<!-- Primera fila, hacia el fondo. -->
+<use class="cargo-white" href="#contenedor-barco" transform="translate(257 175)"></use>
+<use class="cargo-orange" href="#contenedor-barco" transform="translate(386 202)"></use>
+<use class="cargo-black" href="#contenedor-barco" transform="translate(515 229)"></use>
+<use class="cargo-white" href="#contenedor-barco" transform="translate(644 256)"></use>
+<use class="cargo-orange" href="#contenedor-barco" transform="translate(257 112)"></use>
+<use class="cargo-white" href="#contenedor-barco" transform="translate(386 139)"></use>
+<!-- Fila próxima al espectador. -->
+<use class="cargo-orange" href="#contenedor-barco" transform="translate(205 207)"></use>
+<use class="cargo-white" href="#contenedor-barco" transform="translate(334 234)"></use>
+<use class="cargo-orange" href="#contenedor-barco" transform="translate(463 261)"></use>
+<use class="cargo-white" href="#contenedor-barco" transform="translate(592 288)"></use>
+<use class="cargo-black" href="#contenedor-barco" transform="translate(205 144)"></use>
+<use class="cargo-orange" href="#contenedor-barco" transform="translate(334 171)"></use>
+<!-- Superestructura del puente. -->
+<path class="white" d="m60 212 54-31 90 19-54 31Z"></path>
+<path class="white" d="m60 212 90 19v34l-90-20Zm90 19 54-31v34l-54 31Z"></path>
+<path class="white" d="m82 106 71 15v108l-71-16Z"></path>
+<path class="white" d="m153 121 39-23v107l-39 24Z"></path>
+<path class="white" d="m82 106 39-23 71 15-39 23Z"></path>
+<path class="orange" d="m137 59 27 6v38l-27-6Zm27 6 23-13v38l-23 13Z"></path>
+<path class="ink" d="m137 59 23-13 27 6-23 13Zm0 0 27 6v10l-27-6Zm27 6 23-13v10l-23 13Z"></path>
+<path class="white" d="m67 92 41-24 94 20-41 24Z"></path>
+<path class="white" d="m67 92 94 20v32l-94-20Zm94 20 41-24v32l-41 24Z"></path>
+<path class="ink windows" d="m76 102 17 4v11l-17-4Zm25 5 17 4v11l-17-4Zm25 5 17 4v11l-17-4Zm39 7 12-7v11l-12 7Zm19-11 11-6v11l-11 6Z"></path>
+<path class="detail" d="m94 142 44 10m-44 11 44 10m-44 11 44 10m-39-52v52m20-47v51m37-47 24-14m-24 34 24-14m-24 34 24-14"></path>
+<path class="detail" d="M116 72V14m-19 23 38 8m-31 7 24 5m-12-43 14 3"></path>
+<path class="orange" d="M112 14a4 4 0 1 0 8 0 4 4 0 1 0-8 0"></path>
+<!-- Borda, proa y ancla. -->
+<path class="detail" d="m40 230 740 172 100-52M49 221v13m21-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13m22-8v13"></path>
+<path class="detail" d="m811 357 30 6m-15-18v36m-45-6 28 7m-31-36 28 7"></path>
+<path class="detail on-ink" d="m835 416-7 20q-10 2-13-6m13 6q10-2 12-11m-12 11-1-18"></path>
+</g></defs><use href="#barco"></use></svg>

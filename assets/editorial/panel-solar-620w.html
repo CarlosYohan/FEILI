@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Solar 620W Bifacial - Rotación Manual 3D</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #042b6b;
+            --highlight-yellow: #ffd700;
+            --text-dark: #333;
+            
+            /* Colores del marco metálico */
+            --frame-base: #cbd5e1;
+            --frame-dark: #94a3b8;
+            --frame-light: #f8fafc;
+            --gasket-color: #334155; /* Junta de goma */
+            
+            /* Grosor del panel (Fino) */
+            --panel-thickness: 20px;
+            --half-thickness: 10px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1100px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        /* --- HEADER --- */
+        .header {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1;
+        }
+
+        .header .title-box {
+            background-color: var(--highlight-yellow);
+            color: var(--primary-blue);
+            padding: 8px 20px;
+            border-radius: 4px;
+            font-size: 1.6rem;
+            font-weight: 900;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .header .power {
+            color: var(--primary-blue);
+            font-size: 5.5rem;
+            font-weight: 900;
+            margin: 0;
+            letter-spacing: -2px;
+        }
+
+        .header .subtitle {
+            color: var(--primary-blue);
+            font-size: 2.2rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            margin-top: -5px;
+        }
+
+        /* --- MAIN CONTENT --- */
+        .content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        /* --- 3D PANEL WRAPPER --- */
+        .panel-wrapper {
+            flex: 1;
+            min-width: 320px;
+            display: flex;
+            justify-content: center;
+            perspective: 2500px; 
+            padding: 40px;
+            position: relative;
+            
+            /* Configuración para el arrastre */
+            cursor: grab;
+            touch-action: pan-y; 
+            user-select: none; 
+        }
+
+        .panel-wrapper:active {
+            cursor: grabbing;
+        }
+
+        .panel-card {
+            width: 340px;
+            height: 580px;
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.1s ease-out;
+            z-index: 2;
+            transform: rotateY(0deg); 
+        }
+
+        /* --- CARAS PRINCIPALES (FRONTAL Y TRASERA) --- */
+        .panel-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 2px;
+            border: 12px solid var(--frame-base);
+            
+            /* Sombra lateral para efecto de flotación */
+            box-shadow: 
+                15px 0px 30px rgba(0, 0, 0, 0.25),
+                inset 2px 2px 4px var(--frame-light),
+                inset -2px -2px 5px var(--frame-dark),
+                inset 0 0 0 3px var(--gasket-color),
+                inset 0 0 20px rgba(0, 0, 0, 0.9);
+                
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .panel-front {
+            background-color: #0b2a5c;
+            transform: translateZ(var(--half-thickness));
+        }
+        
+        .panel-back {
+            background-color: #0b2a5c;
+            transform: translateZ(calc(var(--half-thickness) * -1)) rotateY(180deg);
+            box-shadow: 
+                15px 0px 30px rgba(0, 0, 0, 0.25),
+                inset 2px 2px 4px var(--frame-light),
+                inset -2px -2px 5px var(--frame-dark),
+                inset 0 0 0 3px #1e293b,
+                inset 0 0 20px rgba(0, 0, 0, 0.9);
+        }
+
+        /* --- CARAS LATERALES (GROSOR DEL MARCO) --- */
+        .panel-side {
+            position: absolute;
+            background-color: var(--frame-base);
+            backface-visibility: hidden;
+            box-shadow: inset 0 0 8px rgba(0,0,0,0.3);
+        }
+
+        .side-right {
+            width: var(--panel-thickness);
+            height: 100%;
+            right: calc(var(--half-thickness) * -1);
+            top: 0;
+            transform: rotateY(90deg);
+            background: linear-gradient(to right, #94a3b8 0%, #cbd5e1 30%, #f8fafc 50%, #94a3b8 80%, #64748b 100%);
+        }
+
+        .side-left {
+            width: var(--panel-thickness);
+            height: 100%;
+            left: calc(var(--half-thickness) * -1);
+            top: 0;
+            transform: rotateY(-90deg);
+            background: linear-gradient(to left, #94a3b8 0%, #cbd5e1 30%, #f8fafc 50%, #94a3b8 80%, #64748b 100%);
+        }
+
+        .side-top {
+            height: var(--panel-thickness);
+            width: 100%;
+            top: calc(var(--half-thickness) * -1);
+            left: 0;
+            transform: rotateX(90deg);
+            background: linear-gradient(to bottom, #94a3b8 0%, #cbd5e1 30%, #f8fafc 50%, #94a3b8 80%, #64748b 100%);
+        }
+
+        .side-bottom {
+            height: var(--panel-thickness);
+            width: 100%;
+            bottom: calc(var(--half-thickness) * -1);
+            left: 0;
+            transform: rotateX(-90deg);
+            background: linear-gradient(to top, #94a3b8 0%, #cbd5e1 30%, #f8fafc 50%, #94a3b8 80%, #64748b 100%);
+        }
+
+        /* --- LÍNEA DIVISORIA CENTRAL (BLANCA Y TRANSPARENTE) --- */
+        .panel-face::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background-color: rgba(255, 255, 255, 0.75); 
+            backdrop-filter: blur(1.5px); 
+            transform: translateY(-50%);
+            z-index: 5;
+            box-shadow: 
+                0 2px 4px rgba(0, 0, 0, 0.4), 
+                0 -1px 1px rgba(255, 255, 255, 0.6),
+                inset 0 1px 2px rgba(255, 255, 255, 0.9);
+        }
+
+        .panel-back::after {
+            background-color: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(1.5px);
+            box-shadow: 
+                0 2px 3px rgba(0,0,0,0.5), 
+                inset 0 1px 1px rgba(255,255,255,0.5);
+        }
+
+        /* --- CUADRÍCULA DE CELDAS --- */
+        .cells-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            grid-template-rows: repeat(24, 1fr);
+            gap: 2px;
+            width: 100%;
+            height: 100%;
+            background-color: #0f172a;
+            padding: 2px;
+            position: relative;
+            z-index: 1; 
+        }
+
+        .cell {
+            position: relative;
+            background-color: #0b2a5c;
+            background-image: repeating-linear-gradient(
+                to bottom,
+                transparent,
+                transparent 9%,
+                rgba(255, 255, 255, 0.08) 9%,
+                rgba(255, 255, 255, 0.08) 10%
+            );
+            border-radius: 1px;
+            overflow: hidden;
+        }
+
+        .cell::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: repeating-linear-gradient(
+                to right,
+                transparent,
+                transparent 15%,
+                rgba(255, 255, 255, 0.2) 15%,
+                rgba(255, 255, 255, 0.2) 17%
+            );
+        }
+
+        .cell.light { background-color: #113670; }
+        .cell.dark { background-color: #071e44; }
+        .cell.slightly-green { background-color: #0d2e5a; }
+
+        .panel-back .cell {
+            background-color: #142a4a;
+            background-image: repeating-linear-gradient(
+                to bottom,
+                transparent,
+                transparent 9%,
+                rgba(200, 200, 200, 0.05) 9%,
+                rgba(200, 200, 200, 0.05) 10%
+            );
+        }
+        .panel-back .cell::after {
+            background-image: repeating-linear-gradient(
+                to right,
+                transparent,
+                transparent 15%,
+                rgba(200, 200, 200, 0.15) 15%,
+                rgba(200, 200, 200, 0.15) 17%
+            );
+        }
+        .panel-back .cell.light { background-color: #1a355c; }
+        .panel-back .cell.dark { background-color: #0d1f38; }
+        
+        /* --- CAJAS DE CONEXIÓN TRASERAS (CENTRADAS Y HORIZONTALES) --- */
+        .back-connectors {
+            position: absolute;
+            top: 50%; /* Centrado vertical exacto con la línea divisoria */
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            gap: 80px; /* Espacio suficiente para los cables horizontales */
+            z-index: 10;
+        }
+
+        .connector-box {
+            width: 65px; 
+            height: 25px;
+            background: linear-gradient(to bottom, #334155, #1e293b, #0f172a);
+            border-radius: 3px;
+            box-shadow: 
+                4px 6px 10px rgba(0,0,0,0.7), 
+                inset 0 1px 2px rgba(255,255,255,0.3),
+                inset 0 -1px 2px rgba(0,0,0,0.8);
+            border: 1px solid #0f172a;
+            position: relative;
+            z-index: 2; /* Por encima de los cables */
+        }
+
+        /* Detalle divisor en la caja */
+        .connector-box::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 5%;
+            width: 90%;
+            height: 1px;
+            background-color: rgba(0, 0, 0, 0.5);
+            box-shadow: 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+
+        /* Cable base (Horizontal) */
+        .connector-cable {
+            width: 45px; /* Largo horizontal */
+            height: 8px; /* Grosor del cable */
+            background: linear-gradient(to bottom, #111, #444, #111);
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            border-radius: 3px;
+            box-shadow: 0px 4px 6px rgba(0,0,0,0.5);
+        }
+
+        /* Cable izquierdo: sale hacia la derecha (se miran entre sí) */
+        .connector-box:first-child .connector-cable {
+            right: -45px;
+        }
+
+        /* Cable derecho: sale hacia la izquierda */
+        .connector-box:last-child .connector-cable {
+            left: -45px;
+        }
+
+        /* Conector MC4 final (Horizontal) */
+        .connector-cable::after {
+            content: '';
+            position: absolute;
+            width: 18px; /* Proporción horizontal */
+            height: 12px;
+            background: linear-gradient(to bottom, #333, #555, #333);
+            border-radius: 2px;
+            border: 1px solid #000;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.7);
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        /* Posicionamiento del MC4 para el cable izquierdo */
+        .connector-box:first-child .connector-cable::after {
+            right: -15px; 
+        }
+
+        /* Posicionamiento del MC4 para el cable derecho */
+        .connector-box:last-child .connector-cable::after {
+            left: -15px; 
+        }
+
+        /* --- ESPECIFICACIONES --- */
+        .specs {
+            flex: 1.2;
+            min-width: 350px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .spec-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 6px;
+            border-bottom: 1px solid var(--primary-blue);
+        }
+
+        .spec-left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .icon-circle {
+            width: 34px;
+            height: 34px;
+            background-color: var(--primary-blue);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 1rem;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .icon-letter {
+            font-family: Arial, sans-serif;
+            font-size: 1.1rem;
+        }
+
+        .spec-label {
+            color: var(--text-dark);
+            font-size: 1rem;
+            font-weight: 500;
+        }
+
+        .spec-value {
+            color: var(--primary-blue);
+            font-size: 1.15rem;
+            font-weight: 800;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 900px) {
+            .content { flex-direction: column; }
+            .header .power { font-size: 4rem; }
+            .header .subtitle { font-size: 1.8rem; }
+            .specs { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header class="header">
+            <div class="title-box">PANEL SOLAR</div>
+            <h1 class="power">620W</h1>
+            <h2 class="subtitle">BIFACIAL</h2>
+        </header>
+
+        <main class="content">
+            
+            <div class="panel-wrapper" id="drag-wrapper">
+                
+                <!-- Panel 3D -->
+                <div class="panel-card" id="panel-card">
+                    
+                    <!-- Cara Frontal -->
+                    <div class="panel-face panel-front">
+                        <div class="cells-grid" id="front-grid"></div>
+                    </div>
+                    
+                    <!-- Cara Trasera (Bifacial) -->
+                    <div class="panel-face panel-back">
+                        <div class="cells-grid" id="back-grid"></div>
+                        
+                        <!-- CAJAS HORIZONTALES EN LA LÍNEA DIVISORIA -->
+                        <div class="back-connectors">
+                            <!-- Caja izquierda -->
+                            <div class="connector-box">
+                                <div class="connector-cable"></div>
+                            </div>
+                            <!-- Caja derecha -->
+                            <div class="connector-box">
+                                <div class="connector-cable"></div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- CARAS LATERALES (GROSOR DEL MARCO) -->
+                    <div class="panel-side side-right"></div>
+                    <div class="panel-side side-left"></div>
+                    <div class="panel-side side-top"></div>
+                    <div class="panel-side side-bottom"></div>
+                    
+                </div>
+            </div>
+
+            <!-- ESPECIFICACIONES -->
+            <div class="specs">
+                <div class="spec-row">
+                    <div class="spec-left">
+                        <div class="icon-circle"><i class="fa-solid fa-bolt"></i></div>
+                        <span class="spec-label">Máximo Poder (Pmax)</span>
+                    </div>
+                    <span class="spec-value">620 W ± 3%</span>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-left">
+                        <div class="icon-circle"><i class="fa-solid fa-gauge-high"></i></div>
+                        <span class="spec-label">Tolerancia de Potencia</span>
+                    </div>
+                    <span class="spec-value">0 ~ +5 W</span>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-left">
+                        <div class="icon-circle"><span class="icon-letter">V</span></div>
+                        <span class="spec-label">Voltaje en el Punto Máximo (Vmp)</span>
+                    </div>
+                    <span class="spec-value">40.39 V</span>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-left">
+                        <div class="icon-circle"><span class="icon-letter">I</span></div>
+                        <span class="spec-label">Corriente en el Punto Máximo (Imp)</span>
+                    </div>
+                    <span class="spec-value">15.35 A</span>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-left">
+                        <div class="icon-circle"><i class="fa-regular fa-circle-dot"></i></div>
+                        <span class="spec-label">Corriente de Cortocircuito (Isc)</span>
+                    </div>
+                    <span class="spec-value">16.30 A</span>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-left">
+                        <div class="icon-circle"><span class="icon-letter">V</span></div>
+                        <span class="spec-label">Voltaje en Circuito Abierto (Voc)</span>
+                    </div>
+                    <span class="spec-value">47.98 V ± 3%</span>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-left">
+                        <div class="icon-circle"><i class="fa-solid fa-weight-hanging"></i></div>
+                        <span class="spec-label">Peso del Módulo</span>
+                    </div>
+                    <span class="spec-value">31.0 kg</span>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-left">
+                        <div class="icon-circle"><i class="fa-solid fa-ruler-combined"></i></div>
+                        <span class="spec-label">Dimensiones</span>
+                    </div>
+                    <span class="spec-value">2278 × 1134 × 30 mm</span>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-left">
+                        <div class="icon-circle"><i class="fa-solid fa-bolt"></i></div>
+                        <span class="spec-label">Máxima Tensión del Sistema (DC)</span>
+                    </div>
+                    <span class="spec-value">1500 V</span>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-left">
+                        <div class="icon-circle"><i class="fa-solid fa-bolt"></i></div>
+                        <span class="spec-label">Máxima Corriente de Protección</span>
+                    </div>
+                    <span class="spec-value">30 A</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // 1. Generador de celdas
+        function generateCells(containerId) {
+            const container = document.getElementById(containerId);
+            const totalCells = 6 * 24;
+
+            for (let i = 0; i < totalCells; i++) {
+                const cell = document.createElement('div');
+                cell.classList.add('cell');
+                
+                const random = Math.random();
+                if (random > 0.85) {
+                    cell.classList.add('light');
+                } else if (random < 0.15) {
+                    cell.classList.add('dark');
+                } else if (random > 0.4 && random < 0.6) {
+                    cell.classList.add('slightly-green');
+                }
+                container.appendChild(cell);
+            }
+        }
+
+        generateCells('front-grid');
+        generateCells('back-grid');
+
+        // 2. Lógica de Arrastre 1:1 (Drag to Rotate)
+        const wrapper = document.getElementById('drag-wrapper');
+        const card = document.getElementById('panel-card');
+
+        let isDragging = false;
+        let previousX = 0;
+        let currentRotation = 0;
+        
+        const sensitivity = 0.6; 
+
+        wrapper.addEventListener('pointerdown', (e) => {
+            isDragging = true;
+            previousX = e.clientX;
+            
+            card.style.transition = 'none';
+            wrapper.setPointerCapture(e.pointerId);
+        });
+
+        wrapper.addEventListener('pointermove', (e) => {
+            if (!isDragging) return;
+
+            const deltaX = e.clientX - previousX;
+            currentRotation += deltaX * sensitivity;
+
+            card.style.transform = `rotateY(${currentRotation}deg)`;
+
+            previousX = e.clientX;
+        });
+
+        const stopDragging = (e) => {
+            if (!isDragging) return;
+            isDragging = false;
+            
+            card.style.transition = 'transform 0.1s ease-out';
+            wrapper.releasePointerCapture(e.pointerId);
+        };
+
+        wrapper.addEventListener('pointerup', stopDragging);
+        wrapper.addEventListener('pointercancel', stopDragging);
+        wrapper.addEventListener('pointerleave', (e) => {
+            if (e.buttons === 0) stopDragging(e);
+        });
+
+    </script>
+</body>
+</html>

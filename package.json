@@ -1,0 +1,12 @@
+{
+  "name": "feili-web",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Sitio comercial de FEILI con catálogo, guía de consulta y dos vías de suministro entre China y Cuba.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "build:catalogo": "node tools/build-catalog.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

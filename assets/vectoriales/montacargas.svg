@@ -1,0 +1,71 @@
+<svg aria-label="montacargas" focusable="false" role="img" viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg"><style>
+.linework{stroke:#171717;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.white{fill:#fff}.orange{fill:#e87726}.ink{fill:#171717}
+.none,.detail,.ribs,.on-ink{fill:none}
+.detail,.ribs,.on-ink{stroke-width:1.05}
+.ribs{stroke-opacity:.55}.on-ink{stroke:#fff}
+</style><defs><g class="linework" id="montacargas">
+<polygon class="white" points="174.8 55.14 178.8 52.84 183.8 53.84 179.8 56.14"></polygon>
+<polygon class="white" points="174.8 55.14 179.8 56.14 179.8 138.14 174.8 137.14"></polygon>
+<polygon class="white" points="179.8 56.14 183.8 53.84 183.8 135.84 179.8 138.14"></polygon>
+<polygon class="white" points="241.8 68.54 245.8 66.24 250.8 67.24 246.8 69.54"></polygon>
+<polygon class="white" points="241.8 68.54 246.8 69.54 246.8 151.54 241.8 150.54"></polygon>
+<polygon class="white" points="246.8 69.54 250.8 67.24 250.8 149.24 246.8 151.54"></polygon>
+<polygon class="white" points="90 161 142.8 130.64 248.8 151.84 196 182.2"></polygon>
+<polygon class="orange" points="90 161 196 182.2 196 236.2 90 215"></polygon>
+<polygon class="white" points="196 182.2 248.8 151.84 248.8 205.84 196 236.2"></polygon>
+<polygon class="white" points="91.8 149.74 143 120.3 176 126.9 124.8 156.34"></polygon>
+<polygon class="orange" points="91.8 149.74 124.8 156.34 124.8 167.34 91.8 160.74"></polygon>
+<polygon class="white" points="124.8 156.34 176 126.9 176 137.9 124.8 167.34"></polygon>
+<polygon class="ink" points="144.4 147.72 170 133 199 138.8 173.4 153.52"></polygon>
+<polygon class="ink" points="144.4 147.72 173.4 153.52 173.4 166.52 144.4 160.72"></polygon>
+<polygon class="ink" points="173.4 153.52 199 138.8 199 151.8 173.4 166.52"></polygon>
+<polygon class="ink" points="144.4 117.72 170 103 177 104.4 151.4 119.12"></polygon>
+<polygon class="ink" points="144.4 117.72 151.4 119.12 151.4 149.12 144.4 147.72"></polygon>
+<polygon class="ink" points="151.4 119.12 177 104.4 177 134.4 151.4 149.12"></polygon>
+<path class="detail" d="M183.4 167.62 L192.4 139.42"></path>
+<ellipse class="none" cx="194.40" cy="136.82" rx="11" ry="5"></ellipse>
+<polygon class="ink" points="215.4 89.12 221 85.9 229 87.5 223.4 90.72"></polygon>
+<polygon class="ink" points="215.4 89.12 223.4 90.72 223.4 240.72 215.4 239.12"></polygon>
+<polygon class="ink" points="223.4 90.72 229 87.5 229 237.5 223.4 240.72"></polygon>
+<polygon class="white" points="223.4 182.72 229.8 179.04 321.8 197.44 315.4 201.12"></polygon>
+<polygon class="white" points="223.4 182.72 315.4 201.12 315.4 207.12 223.4 188.72"></polygon>
+<polygon class="white" points="315.4 201.12 321.8 197.44 321.8 203.44 315.4 207.12"></polygon>
+<polygon class="ink" points="251.4 68.42 257 65.2 265 66.8 259.4 70.02"></polygon>
+<polygon class="ink" points="251.4 68.42 259.4 70.02 259.4 220.02 251.4 218.42"></polygon>
+<polygon class="ink" points="259.4 70.02 265 66.8 265 216.8 259.4 220.02"></polygon>
+<polygon class="white" points="259.4 162.02 265.8 158.34 357.8 176.74 351.4 180.42"></polygon>
+<polygon class="white" points="259.4 162.02 351.4 180.42 351.4 186.42 259.4 168.02"></polygon>
+<polygon class="white" points="351.4 180.42 357.8 176.74 357.8 182.74 351.4 186.42"></polygon>
+<polygon class="white" points="213.4 83.72 255 59.8 267 62.2 225.4 86.12"></polygon>
+<polygon class="orange" points="213.4 83.72 225.4 86.12 225.4 93.12 213.4 90.72"></polygon>
+<polygon class="orange" points="225.4 86.12 267 62.2 267 69.2 225.4 93.12"></polygon>
+<polygon class="white" points="213.4 183.72 255 159.8 267 162.2 225.4 186.12"></polygon>
+<polygon class="orange" points="213.4 183.72 225.4 186.12 225.4 197.12 213.4 194.72"></polygon>
+<polygon class="orange" points="225.4 186.12 267 162.2 267 173.2 225.4 197.12"></polygon>
+<polygon class="white" points="126 83.2 130 80.9 135 81.9 131 84.2"></polygon>
+<polygon class="white" points="126 83.2 131 84.2 131 166.2 126 165.2"></polygon>
+<polygon class="white" points="131 84.2 135 81.9 135 163.9 131 166.2"></polygon>
+<polygon class="white" points="193 96.6 197 94.3 202 95.3 198 97.6"></polygon>
+<polygon class="white" points="193 96.6 198 97.6 198 179.6 193 178.6"></polygon>
+<polygon class="white" points="198 97.6 202 95.3 202 177.3 198 179.6"></polygon>
+<polygon class="white" points="115.8 78.64 178.2 42.76 261.2 59.36 198.8 95.24"></polygon>
+<polygon class="white" points="115.8 78.64 198.8 95.24 198.8 101.24 115.8 84.64"></polygon>
+<polygon class="white" points="198.8 95.24 261.2 59.36 261.2 65.36 198.8 101.24"></polygon>
+<path class="detail" d="M128.8 81.24 L191.2 45.36"></path>
+<path class="detail" d="M184.8 92.44 L247.2 56.56"></path>
+<polygon class="white" points="245.8 116.44 293.8 88.84 370.8 104.24 322.8 131.84"></polygon>
+<polygon class="orange" points="245.8 116.44 322.8 131.84 322.8 203.84 245.8 188.44"></polygon>
+<polygon class="white" points="322.8 131.84 370.8 104.24 370.8 176.24 322.8 203.84"></polygon>
+<polygon class="orange" points="280.45 123.37 328.45 95.77 336.45 97.37 288.45 124.97"></polygon>
+<polygon class="white" points="280.45 123.37 288.45 124.97 288.45 140.97 280.45 139.37"></polygon>
+<path class="detail" d="M254.8 177.24 L269.8 180.24"></path>
+<path class="detail" d="M254.8 182.24 L264.8 184.24"></path>
+<ellipse class="ink" cx="108.00" cy="230.70" rx="13.94" ry="17"></ellipse>
+<ellipse class="white" cx="108.00" cy="230.70" rx="5.949999999999999" ry="7.31"></ellipse>
+<ellipse class="orange" cx="108.00" cy="230.70" rx="2.04" ry="2.55"></ellipse>
+<ellipse class="ink" cx="186.00" cy="244.30" rx="18.04" ry="22"></ellipse>
+<ellipse class="white" cx="186.00" cy="244.30" rx="7.699999999999999" ry="9.459999999999999"></ellipse>
+<ellipse class="orange" cx="186.00" cy="244.30" rx="2.6399999999999997" ry="3.3"></ellipse>
+<polygon class="white" points="94 186.8 117 191.4 117 182.4 94 177.8"></polygon>
+</g></defs><use href="#montacargas"></use></svg>

@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#262626">
+<title>Catálogo comercial | FEILI</title><meta name="description" content="Explora las referencias de productos de FEILI. Filtra por categoría o código y prepara una lista para solicitar cotización."><meta property="og:type" content="website"><meta property="og:locale" content="es_CU"><meta property="og:title" content="Catálogo comercial | FEILI"><meta property="og:description" content="Explora las referencias de productos de FEILI. Filtra por categoría o código y prepara una lista para solicitar cotización.">
+<link rel="icon" href="assets/brand/icono-app.png"><link rel="preload" href="assets/fonts/roboto-400-latino.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="marca.css">
+<link rel="stylesheet" href="scrolly.css">
+<noscript><style>.menu-toggle,.motion-toggle,.catalog-topline,.catalog-toolbar,.catalog-meta,#catalog-grid,.more-results,.source-note{display:none!important}@media(max-width:760px){.mobile-nav[hidden]{position:static;display:flex!important;flex-wrap:wrap;gap:.7rem;padding:.4rem var(--pad);box-shadow:none}.mobile-nav a{border:0;padding:.2rem}}</style></noscript>
+<script src="config.js" defer></script><script src="products-loader.js" defer></script><script src="app.js" defer></script><script src="scrolly.js" defer></script></head><body data-page="catalogo">
+<a href="#contenido" class="skip-link">Saltar al contenido</a><svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true" focusable="false"><defs><symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3.25" y="3.25" width="7" height="7" rx="1.1"/><rect x="13.75" y="3.25" width="7" height="7" rx="1.1"/><rect x="3.25" y="13.75" width="7" height="7" rx="1.1"/><rect x="13.75" y="13.75" width="7" height="7" rx="1.1"/></symbol><symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4.8" width="14" height="16" rx="2"/><rect x="9" y="2.5" width="6" height="4" rx="1.3"/><path d="M8.8 11h6.4m-6.4 4h6.4"/></symbol><symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5a2.4 2.4 0 0 1-2.4 2.4H10L4 21v-4.1a2.4 2.4 0 0 1-1-2V6.7a2.5 2.5 0 0 1 2.5-2.5H18a2.5 2.5 0 0 1 2.5 2.5z"/><path d="M7 9h9m-9 3.4h6"/></symbol><symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3.4 9h17.2M3.4 15h17.2"/></symbol><symbol id="i-ship" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 14 9-3 9 3-2.8 5.2M5.7 19.2 3 14m2.8-1V7.5h12.4v5.4M9.5 7.5V4h5v3.5M12 11v6m-10 3.5c2.5-2.1 3.8 1.4 6.6-.3 2.5-1.6 4.2 1.6 6.8 0 2.4-1.5 4 1.7 6.6 0"/></symbol><symbol id="i-crane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h6m4 0h6M6 20V8m11 12V8M3 8h18V5H3zm3 0 11 12m0-12L6 20m13-12v4.8c0 1.9 2.8 1.9 2.8 0"/></symbol><symbol id="i-warehouse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.5 12 3l9.5 6.5M4 9v11h16V9M8 20v-8h8v8m-8-5h8m-8 2.6h8"/></symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol><symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></symbol><symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></symbol><symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6.5 9.5 5.5 5 5.5-5"/></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5h18M3 16.5h18"/></symbol><symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 7 8.5-4.5L20.5 7v10L12 21.5 3.5 17zM3.5 7l8.5 4.7L20.5 7M12 11.7v9.8M7.5 4.9 16 9.5"/></symbol><symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol><symbol id="i-save" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol><symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5.5v13M15 5.5v13" stroke-width="3"/></symbol><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m8 5 11 7-11 7z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 14 0z"/><circle cx="12" cy="10" r="2.2"/></symbol><symbol id="i-controls" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h5m4 0h7M4 17h9m4 0h3"/><circle cx="11" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></symbol><symbol id="i-detail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h8l4 4V20H6zM14 3.5V8h4M9 12h6m-6 3.5h6"/></symbol><symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 20 4.8-1L20 7.8 16.2 4 5 15.2zM14.6 5.6l3.8 3.8"/></symbol><symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.7 8.3-2.3 5.1-5.1 2.3 2.3-5.1z"/></symbol></defs></svg>
+<header class="site-header" id="inicio"><div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="FEILI, inicio"><img src="assets/brand/feili-horizontal.png" width="340" height="116" alt="FEILI"></a>
+      <nav class="desktop-nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="catalogo.html" aria-current="page">Catálogo</a><a href="index.html#soluciones">Soluciones</a><a href="index.html#vias">Cómo comprar</a><a href="nosotros.html">Nosotros</a></nav>
+      <div class="header-actions"><button class="list-trigger js-only" type="button" id="quote-fab" aria-label="Abrir mi lista de consulta" aria-haspopup="dialog"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-list"></use></svg><span id="quote-count" hidden>0</span></button>
+      <a class="nav-contact" href="contacto.html"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-chat"></use></svg><span>Consultar</span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg></button></div>
+    </div><nav id="mobile-menu" class="mobile-nav" aria-label="Navegación móvil" hidden><a href="index.html">Inicio</a><a href="catalogo.html" aria-current="page">Catálogo</a><a href="index.html#soluciones">Soluciones</a><a href="index.html#vias">Cómo comprar</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a></nav></header><main id="contenido" tabindex="-1"><section class="subhero"><div class="wrap subhero-inner"><div><nav class="crumbs" aria-label="Ruta"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Catálogo</span></nav><h1>Productos para <em>tu negocio.</em></h1><p>Busca por nombre, categoría o código. Reúne las referencias que te interesan en una sola consulta.</p></div><div class="lomo" aria-label="Edición de referencia"><span class="lomo-ribs" aria-hidden="true"></span><div><small>Catálogo comercial</small><b>23 nov. 2026</b><span data-catalog-summary>187 referencias · 13 categorías</span></div></div></div></section><section class="wrap catalog-workspace" id="filtros" aria-label="Buscar referencias"><noscript><div class="catalogo-texto"><h2>Índice de referencias</h2><p>Consulta por categoría. Precios y disponibilidad se confirman con FEILI.</p>
+<!-- indice-productos:inicio -->
+<details><summary>Accesorios · 1</summary><ul>
+  <li>Batería para vehículo 12 V / 40 Ah <small>N40</small></li>
+</ul></details>
+<details><summary>Eléctrico · 27</summary><ul>
+  <li>Interruptor doble de pared <small>P02-03</small></li>
+  <li>Cinta aislante de PVC <small>CA-PVC-BLACK</small></li>
+  <li>Tomacorriente doble <small>ENCHDB-WHITE</small></li>
+  <li>Lámpara de techo LED <small>P03-02</small></li>
+  <li>Tubo de luz LED T8, 0,6 m <small>P03-03</small></li>
+  <li>Tubo de luz LED T8, 1,2 m <small>P03-04</small></li>
+  <li>Dicroica LED 9 W <small>QP-LSLED-9W</small></li>
+  <li>Dicroica LED 12 W, luz fría <small>P04-01</small></li>
+  <li>Dicroica LED 12 W, luz cálida <small>P04-02</small></li>
+  <li>Dicroica LED 5 W, luz fría <small>P04-03</small></li>
+  <li>Dicroica LED 5 W, luz cálida <small>P04-04</small></li>
+  <li>Dicroica LED 7 W, luz fría <small>P04-05</small></li>
+  <li>Dicroica LED 7 W, luz cálida <small>P05-01</small></li>
+  <li>Dicroica LED 9 W, luz cálida <small>P05-02</small></li>
+  <li>Bombilla LED 12 W, luz fría <small>P05-03</small></li>
+  <li>Bombilla LED 12 W, luz cálida <small>P05-04</small></li>
+  <li>Bombilla LED 7 W, luz fría <small>P05-05</small></li>
+  <li>Bombilla LED 7 W, luz cálida <small>P06-01</small></li>
+  <li>Bombilla LED 9 W, luz fría <small>P06-02</small></li>
+  <li>Bombilla LED 9 W, luz cálida <small>P06-03</small></li>
+  <li>Socket E27 <small>P06-04</small></li>
+  <li>Socket para dicroica <small>P06-05</small></li>
+  <li>Tapa de tomacorriente, marfil <small>P07-01</small></li>
+  <li>Tapa de interruptor, marfil <small>P07-02</small></li>
+  <li>Tapa de tomacorriente, blanca <small>P07-03</small></li>
+  <li>Tomacorriente doble, estilo americano <small>P07-04</small></li>
+  <li>Videoportero con pantalla <small>P07-05</small></li>
+</ul></details>
+<details><summary>Energía fotovoltaica · 1</summary><ul>
+  <li>Sistema solar fotovoltaico 5 kW / 12 kWh <small>P08-01</small></li>
+</ul></details>
+<details><summary>Ferretería · 40</summary><ul>
+  <li>Desincrustante líquido <small>P08-02</small></li>
+  <li>Desengrasante líquido <small>P08-03</small></li>
+  <li>Brocha para pintar de 2,5 pulgadas <small>P08-04</small></li>
+  <li>Cinta de teflón <small>P08-05</small></li>
+  <li>Tee de polipropileno de 1/2 pulgada <small>H01-1/2</small></li>
+  <li>Tee de polipropileno de 3/4 pulgada <small>H01-3/4</small></li>
+  <li>Codo PP de 1 pulgada <small>P09-03</small></li>
+  <li>Codo PP de 1/2 pulgada <small>P09-04</small></li>
+  <li>Codo PP de 3/4 pulgada <small>P09-05</small></li>
+  <li>Unión universal PP de 1 pulgada <small>P10-01</small></li>
+  <li>Unión universal PP de 1/2 pulgada <small>P10-02</small></li>
+  <li>Unión universal PP de 3/4 pulgada <small>P10-03</small></li>
+  <li>Nudo PP de 1 pulgada <small>P10-04</small></li>
+  <li>Nudo PP de 1/2 pulgada <small>P10-05</small></li>
+  <li>Nudo PP de 3/4 pulgada <small>P11-01</small></li>
+  <li>Codo tipo curva PP de 3/4 pulgada <small>P11-02</small></li>
+  <li>Reducido hembra PP 1/2–3/4 <small>P11-03</small></li>
+  <li>Reducido hembra PP 1–3/4 <small>P11-04</small></li>
+  <li>Reducido macho PP de 1/2 pulgada <small>P11-05</small></li>
+  <li>Reducido macho PP de 3/4 pulgada <small>P12-01</small></li>
+  <li>Codo hembra–macho PP de 1 pulgada <small>P12-02</small></li>
+  <li>Codo hembra–macho PP de 3/4 pulgada <small>P12-03</small></li>
+  <li>Reducido hembra PP 1–1/2 <small>P12-04</small></li>
+  <li>Reducido hembra PP 3/4–1/2 <small>P12-05</small></li>
+  <li>Tapón PP de 1 pulgada <small>P13-01</small></li>
+  <li>Tapón PP de 3/4 pulgada <small>P13-02</small></li>
+  <li>Codo de 45° PP de 1 pulgada <small>P13-03</small></li>
+  <li>Codo de 45° PP de 3/4 pulgada <small>P13-04</small></li>
+  <li>Grifo curvo para lavabo <small>P13-05</small></li>
+  <li>Manguera flexible de 5 m <small>P14-01</small></li>
+  <li>Tubería hidráulica PP de 1 pulgada <small>P14-02</small></li>
+  <li>Tubería hidráulica PP de 1/2 pulgada <small>P14-03</small></li>
+  <li>Tubería hidráulica PP de 3/4 pulgada <small>P14-04</small></li>
+  <li>Tornillos autoperforantes 3,5 × 25 mm <small>P14-05</small></li>
+  <li>Tornillos autoperforantes 3,5 × 35 mm <small>P15-01</small></li>
+  <li>Tornillos autoperforantes 3,5 × 40 mm <small>P15-02</small></li>
+  <li>Tubo de luz LED T8 de 20 W <small>P15-03</small></li>
+  <li>Pintura vinílica blanca 20 kg <small>VEXT-WHITE</small></li>
+  <li>Grifo recto mezclador <small>P15-05</small></li>
+  <li>Sellador sintético <small>P16-01</small></li>
+</ul></details>
+<details><summary>Grifería · 36</summary><ul>
+  <li>Ducha regadera de mano <small>P16-02</small></li>
+  <li>Grifo mezclador de pared <small>P16-03</small></li>
+  <li>Grifo mezclador para lavamanos <small>P16-04</small></li>
+  <li>Grifo de paso <small>P16-05</small></li>
+  <li>Grifo de corte de palanca <small>P17-01</small></li>
+  <li>Grifo para fregadero o jardín <small>P17-02</small></li>
+  <li>Grifo de paso compacto <small>P17-03</small></li>
+  <li>Grifo hidráulico de paso <small>P17-04</small></li>
+  <li>Desagüe cuadrado de acero inoxidable <small>P17-05</small></li>
+  <li>Grifo sencillo para lavabo <small>P18-01</small></li>
+  <li>Latiguillo hidráulico flexible <small>P18-02</small></li>
+  <li>Flexo para ducha <small>P18-03</small></li>
+  <li>Latiguillo hidráulico 60 cm <small>P18-04</small></li>
+  <li>Latiguillo hidráulico 40 cm <small>P18-05</small></li>
+  <li>Latiguillo hidráulico 60 cm <small>P19-01</small></li>
+  <li>Grifo mezclador de doble llave <small>P19-02</small></li>
+  <li>Grifo mezclador con caño <small>P19-03</small></li>
+  <li>Reloj contador de agua <small>P19-04</small></li>
+  <li>Toallero de baño <small>P19-05</small></li>
+  <li>Tubo de desagüe flexible <small>P20-01</small></li>
+  <li>Tapa de inodoro <small>P20-02</small></li>
+  <li>Grifo mezclador de lavabo <small>P20-03</small></li>
+  <li>Regadera para ducha rectangular <small>P20-04</small></li>
+  <li>Grifo de paso triple <small>P20-05</small></li>
+  <li>Flexo reforzado para ducha <small>P21-01</small></li>
+  <li>Grifo válvula de paso <small>P21-02</small></li>
+  <li>Grifo de descarga con pedal <small>P21-03</small></li>
+  <li>Grifo mezclador recto <small>P21-04</small></li>
+  <li>Set integral de ducha <small>P21-05</small></li>
+  <li>Latiguillo flexible de 30 cm <small>P22-01</small></li>
+  <li>Latiguillo flexible de 50 cm <small>P22-02</small></li>
+  <li>Latiguillo de conexión mixta 30 cm <small>P22-03</small></li>
+  <li>Latiguillo de conexión mixta 50 cm <small>P22-04</small></li>
+  <li>Grifo mezclador de pared <small>P22-05</small></li>
+  <li>Dispensador de gel <small>P23-01</small></li>
+  <li>Grifo recto mezclador negro <small>P23-02</small></li>
+</ul></details>
+<details><summary>Útiles del hogar · 6</summary><ul>
+  <li>Envase para alimentos 180 ml <small>P23-03</small></li>
+  <li>Envase para alimentos 180 ml <small>P23-04</small></li>
+  <li>Cubierta de envase <small>P23-05</small></li>
+  <li>Cubierta para envase <small>P24-01</small></li>
+  <li>Cubierta para envase americano <small>P24-02</small></li>
+  <li>Envase doble compartimento <small>P24-03</small></li>
+</ul></details>
+<details><summary>Hostelería · 10</summary><ul>
+  <li>Copa de vino de vidrio <small>P24-04</small></li>
+  <li>Vaso de agua de vidrio <small>P24-05</small></li>
+  <li>Vaso de agua cristalino <small>P25-01</small></li>
+  <li>Taza de café con plato <small>P25-02</small></li>
+  <li>Taza para capuchino <small>P25-03</small></li>
+  <li>Plato llano de 28 cm <small>P25-04</small></li>
+  <li>Servilletas de papel <small>P25-05</small></li>
+  <li>Toalla de baño blanca <small>P26-01</small></li>
+  <li>Toalla de baño azul <small>P26-02</small></li>
+  <li>Papel higiénico <small>P26-03</small></li>
+</ul></details>
+<details><summary>Textil · 1</summary><ul>
+  <li>Juego de sábanas blanco <small>P26-04</small></li>
+</ul></details>
+<details><summary>Misceláneas · 5</summary><ul>
+  <li>Cintillo femenino azul <small>P26-05</small></li>
+  <li>Cintillo femenino estampado <small>P27-01</small></li>
+  <li>Cintillo femenino negro <small>P27-02</small></li>
+  <li>Cintillo femenino rosa <small>P27-03</small></li>
+  <li>Cintillo femenino beige <small>P27-04</small></li>
+</ul></details>
+<details><summary>Material de oficina · 45</summary><ul>
+  <li>Presilladora de escritorio <small>P27-05</small></li>
+  <li>Presilladora de escritorio reforzada <small>P28-01</small></li>
+  <li>Ponchadora de dos orificios <small>P28-02</small></li>
+  <li>Bolígrafo de tinta azul <small>P28-03</small></li>
+  <li>Ponchadora roja <small>P28-04</small></li>
+  <li>Bolígrafo en colores surtidos <small>P28-05</small></li>
+  <li>Bolígrafo de tinta negra <small>P29-01</small></li>
+  <li>Bolígrafo trazo medio negro <small>P29-02</small></li>
+  <li>Bolígrafo gel clásico negro <small>P29-03</small></li>
+  <li>Bolígrafo de tinta negra <small>P29-04</small></li>
+  <li>Cuchilla retráctil <small>P29-05</small></li>
+  <li>Calculadora de mesa <small>P30-01</small></li>
+  <li>Bolígrafo de tinta negra <small>P30-02</small></li>
+  <li>Tijera de oficina <small>P30-03</small></li>
+  <li>Bolígrafo gel <small>P30-04</small></li>
+  <li>Calculadora de escritorio <small>P30-05</small></li>
+  <li>Calculadora electrónica compacta <small>P31-01</small></li>
+  <li>Calculadora comercial <small>P31-02</small></li>
+  <li>Portacinta adhesiva <small>P31-03</small></li>
+  <li>Pegamento termofusible en barras <small>P31-04</small></li>
+  <li>Rotulador permanente <small>P31-05</small></li>
+  <li>Bolígrafo negro <small>P32-01</small></li>
+  <li>Corrector líquido tipo lápiz <small>P32-02</small></li>
+  <li>Bolígrafo gel negro <small>P32-03</small></li>
+  <li>Rotulador permanente negro <small>P32-04</small></li>
+  <li>Bolígrafo gel punta fina <small>P32-05</small></li>
+  <li>Bolígrafo gel con repuesto <small>P33-01</small></li>
+  <li>Bolígrafo tradicional negro <small>P33-02</small></li>
+  <li>Bolígrafo tradicional azul <small>P33-03</small></li>
+  <li>Pistola de pegamento caliente 100 W <small>P33-04</small></li>
+  <li>Pistola de pegamento caliente 60 W <small>P33-05</small></li>
+  <li>Archivador de escritorio <small>P34-01</small></li>
+  <li>Clips para carpetas <small>P34-02</small></li>
+  <li>Clips sujetapapeles <small>P34-03</small></li>
+  <li>Bolsa para documentos A4 <small>P34-04</small></li>
+  <li>Bolsa transparente para documentos <small>P34-05</small></li>
+  <li>Calculadora comercial <small>P35-01</small></li>
+  <li>Bolígrafo clásico de tinta negra <small>P35-02</small></li>
+  <li>Bolígrafo punta gruesa <small>P35-03</small></li>
+  <li>Carpeta azul para documentos <small>P35-04</small></li>
+  <li>Carpeta archivadora <small>P35-05</small></li>
+  <li>Bolígrafos surtidos <small>P36-01</small></li>
+  <li>Papel de colores A4 <small>P36-02</small></li>
+  <li>Servilletas de papel <small>P36-03</small></li>
+  <li>Presillas metálicas <small>P36-04</small></li>
+</ul></details>
+<details><summary>Neumáticos · 10</summary><ul>
+  <li>Neumático para automóvil 175/65R14 <small>P36-05</small></li>
+  <li>Neumático de carga 235/75R17.5 <small>P37-01</small></li>
+  <li>Neumático con cámara 3.50-18 <small>P37-02</small></li>
+  <li>Neumático con cámara 2.50-18 <small>P37-03</small></li>
+  <li>Neumático con cámara 3.50-16 <small>P37-04</small></li>
+  <li>Neumático macizo para montacargas 5.00-8 <small>P37-05</small></li>
+  <li>Neumático con cámara para elevadores 5.00-8 <small>P38-01</small></li>
+  <li>Neumático industrial para montacargas 7.00-9 <small>P38-02</small></li>
+  <li>Neumático industrial con cámara <small>P38-03</small></li>
+  <li>Neumático industrial con cámara <small>P38-04</small></li>
+</ul></details>
+<details><summary>Herramientas · 4</summary><ul>
+  <li>Taladro eléctrico con percusión <small>P38-05</small></li>
+  <li>Pulidora eléctrica <small>P39-01</small></li>
+  <li>Sierra circular para metales <small>P39-02</small></li>
+  <li>Pulidora angular 4,5 pulgadas <small>P39-03</small></li>
+</ul></details>
+<details><summary>Medios de protección · 1</summary><ul>
+  <li>Botas de trabajo impermeables <small>P39-04</small></li>
+</ul></details>
+<!-- indice-productos:fin -->
+</div></noscript>
+<div class="catalog-topline"><div class="eyebrow"><span aria-hidden="true"></span>REFERENCIAS DE PRODUCTO</div><span>Edición del 23 nov. 2026</span></div>
+<p id="catalog-live-status" class="catalog-live-status" hidden role="status"></p>
+<div class="catalog-toolbar"><label class="field">Buscar producto<span class="field-control search"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg><input id="product-search" type="search" placeholder="Nombre o código de referencia" autocomplete="off"></span></label>
+<label class="field">Categoría<span class="field-control"><select id="category-filter"><option value="todas">Todas las categorías</option></select><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-chevron"></use></svg></span></label>
+<label class="field">Ordenar por<span class="field-control"><select id="sort-filter"><option value="default">Orden del catálogo</option><option value="name">Nombre de A a Z</option><option value="category">Categoría</option></select><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-chevron"></use></svg></span></label></div>
+<div class="catalog-meta"><span id="result-count" role="status" aria-live="polite" data-product-total>187 referencias</span><button type="button" class="text-link" id="clear-filters" hidden>Limpiar filtros</button></div><div id="catalog-grid" class="product-grid"></div>
+<div class="empty-state" id="catalog-empty" hidden><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg><h2>Sin coincidencias</h2><p>Prueba otro nombre o código. También puedes consultar un pedido desde China.</p><a class="text-link" href="contacto.html?interes=Pedido%20desde%20China">Consultar al equipo comercial</a></div><div class="more-results"><button class="button button-line" id="load-more" type="button" hidden><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg>Mostrar más referencias</button></div>
+<p class="source-note">Fotografías del catálogo documental. Disponibilidad actualizada al 23 de noviembre de 2026. Precios y existencias según inventario real de Huafang-Feili.</p></section><section class="cta-band"><div class="wrap cta-inner"><div><div class="eyebrow"><span aria-hidden="true"></span>ATENCIÓN COMERCIAL</div><h2>¿Buscas otro producto?</h2><p>Describe sus características y el volumen estimado para estudiar opciones de suministro.</p></div><a class="button button-ink" href="contacto.html?interes=Pedido%20a%20medida"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-chat"></use></svg>Consultar un pedido</a></div></section></main><footer class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-brand"><a class="brand" href="index.html"><img src="assets/brand/feili-horizontal.png" alt="FEILI" width="340" height="116" loading="lazy"></a><p>FEILI. Impulsamos tu empresa con calidad y compromiso.</p></div><nav aria-label="Pie de página"><a href="catalogo.html">Catálogo</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a></nav></div><div class="footer-base"><span>© <span data-year>2026</span> FEILI</span><a href="privacidad.html">Privacidad y uso de datos</a></div></div></footer><dialog id="quote-drawer" class="drawer" aria-labelledby="drawer-title"><div class="drawer-content"><div class="dialog-top"><div class="eyebrow"><span aria-hidden="true"></span>COTIZACIÓN</div><button class="icon-button" data-close="quote-drawer" id="close-drawer" type="button" aria-label="Cerrar lista"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button></div><h2 id="drawer-title">Mi lista de consulta</h2><p>Revisa las cantidades que quieres cotizar.</p><div id="quote-items" class="quote-items"></div><div class="drawer-bottom"><a class="button button-ink" id="prepare-quote" href="contacto.html?interes=Productos%20del%20cat%C3%A1logo"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-chat"></use></svg>Preparar solicitud</a><button class="text-link" type="button" id="clear-quote">Vaciar lista</button></div></div></dialog>
+    <dialog class="product-dialog" id="product-dialog" aria-labelledby="product-dialog-title"><button class="icon-button modal-close" id="dialog-close" data-close="product-dialog" type="button" aria-label="Cerrar ficha"><svg class="icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button><div id="product-detail"></div></dialog><div class="toast" role="status" id="feili-toast" aria-live="polite"></div></body></html>

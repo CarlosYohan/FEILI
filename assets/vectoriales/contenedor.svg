@@ -1,0 +1,26 @@
+<svg aria-label="contenedor" focusable="false" role="img" viewBox="-20 -75 350 250" xmlns="http://www.w3.org/2000/svg"><style>
+.linework{stroke:#171717;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.white{fill:var(--light-fill,#fff)}
+.orange{fill:var(--orange-fill,#e87726)}
+.ink{fill:#171717}
+.none,.detail,.ribs,.on-ink{fill:none}
+.detail,.ribs,.on-ink{stroke-width:1.1}
+.ribs{stroke:var(--rib-color,#171717);stroke-opacity:var(--rib-opacity,.5)}
+.on-ink{stroke:white;stroke-opacity:.72}
+.slat{fill:var(--pallet-slat,#fff);stroke:var(--pallet-slat-stroke,#171717);stroke-width:var(--pallet-slat-width,1.8)}
+.pallet-dark{--light-fill:#171717;--orange-fill:#fff;--pallet-slat:#171717;--pallet-slat-stroke:#fff;--pallet-slat-width:1}
+.container-white{--orange-fill:#fff;--light-fill:#e87726}
+.small-container{stroke-width:1.5}
+.cargo-orange{--cargo:#e87726;--cargo-top:#fff;--cargo-end:#e87726}
+.cargo-white{--cargo:#fff;--cargo-top:#fff;--cargo-end:#fff}
+.cargo-black{--cargo:#171717;--cargo-top:#171717;--cargo-end:#fff;--rib-color:#fff;--rib-opacity:.65}
+.cargo-face{fill:var(--cargo)}.cargo-top{fill:var(--cargo-top)}.cargo-end{fill:var(--cargo-end)}
+</style><defs><g class="linework" id="contenedor">
+<path class="white" d="M0 0 100-56 310-14 210 42Z"></path>
+<path class="orange" d="M0 0 210 42V150L0 108Z"></path>
+<path class="white" d="M210 42 310-14V94L210 150Z"></path>
+<g class="ribs"><path d="M16.2 12.2v90"></path><path d="M32.3 15.5v90"></path><path d="M48.5 18.7v90"></path><path d="M64.6 21.9v90"></path><path d="M80.8 25.2v90"></path><path d="M96.9 28.4v90"></path><path d="M113.1 31.6v90"></path><path d="M129.2 34.8v90"></path><path d="M145.4 38.1v90"></path><path d="M161.5 41.3v90"></path><path d="M177.7 44.5v90"></path><path d="M193.8 47.8v90"></path></g>
+<path class="detail" d="M9 10 201 48V138L9 100ZM218 46 302-1V87L218 135Z M260 23V112"></path>
+<path class="detail" d="M237 39V117M282 13V92M232 71l10-6m35-19 10-6"></path>
+<path class="ink" d="m0 0 8 2v8l-8-2Zm202 40 8 2v8l-8-2ZM0 99l8 2v7l-8-1Zm202 39 8 2v10l-8-2ZM302-12l8-2v8l-8 4Zm0 99 8-5v12l-8 4Z"></path>
+</g></defs><use href="#contenedor"></use></svg>

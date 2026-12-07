@@ -1,0 +1,25 @@
+<svg aria-label="caja cerrada" focusable="false" role="img" viewBox="-20 -45 225 250" xmlns="http://www.w3.org/2000/svg"><style>
+.linework{stroke:#171717;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.white{fill:var(--light-fill,#fff)}
+.orange{fill:var(--orange-fill,#e87726)}
+.ink{fill:#171717}
+.none,.detail,.ribs,.on-ink{fill:none}
+.detail,.ribs,.on-ink{stroke-width:1.1}
+.ribs{stroke:var(--rib-color,#171717);stroke-opacity:var(--rib-opacity,.5)}
+.on-ink{stroke:white;stroke-opacity:.72}
+.slat{fill:var(--pallet-slat,#fff);stroke:var(--pallet-slat-stroke,#171717);stroke-width:var(--pallet-slat-width,1.8)}
+.pallet-dark{--light-fill:#171717;--orange-fill:#fff;--pallet-slat:#171717;--pallet-slat-stroke:#fff;--pallet-slat-width:1}
+.container-white{--orange-fill:#fff;--light-fill:#e87726}
+.small-container{stroke-width:1.5}
+.cargo-orange{--cargo:#e87726;--cargo-top:#fff;--cargo-end:#e87726}
+.cargo-white{--cargo:#fff;--cargo-top:#fff;--cargo-end:#fff}
+.cargo-black{--cargo:#171717;--cargo-top:#171717;--cargo-end:#fff;--rib-color:#fff;--rib-opacity:.65}
+.cargo-face{fill:var(--cargo)}.cargo-top{fill:var(--cargo-top)}.cargo-end{fill:var(--cargo-end)}
+</style><defs><g class="linework" id="caja-cerrada">
+<path class="white" d="M0 25 88-24 176 25 88 74Z"></path>
+<path class="orange" d="m0 25 88 49v96L0 121Z"></path>
+<path class="white" d="m88 74 88-49v96l-88 49Z"></path>
+<path class="orange" d="m35 5 18-10 88 49-18 10Z"></path>
+<path class="orange" d="m123 54 18-10v31l-18 10Z"></path>
+<path class="detail" d="m15 103 25 14m-25-5 17 10"></path>
+</g></defs><use href="#caja-cerrada"></use></svg>

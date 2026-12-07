@@ -1,0 +1,62 @@
+<svg aria-label="camion" focusable="false" role="img" viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg"><style>
+.linework{stroke:#171717;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.white{fill:#fff}.orange{fill:#e87726}.ink{fill:#171717}
+.none,.detail,.ribs,.on-ink{fill:none}
+.detail,.ribs,.on-ink{stroke-width:1.05}
+.ribs{stroke-opacity:.55}.on-ink{stroke:#fff}
+</style><defs><g class="linework" id="camion-contenedor">
+<polygon class="white" points="36 183.6 96.8 148.64 315.8 192.44 255 227.4"></polygon>
+<polygon class="ink" points="36 183.6 255 227.4 255 237.4 36 193.6"></polygon>
+<polygon class="ink" points="255 227.4 315.8 192.44 315.8 202.44 255 237.4"></polygon>
+<polygon class="white" points="257 227.8 317.8 192.84 416.8 212.64 356 247.6"></polygon>
+<polygon class="ink" points="257 227.8 356 247.6 356 259.6 257 239.8"></polygon>
+<polygon class="ink" points="356 247.6 416.8 212.64 416.8 224.64 356 259.6"></polygon>
+<polygon class="white" points="33 84 93.8 49.04 308.8 92.04 248 127"></polygon>
+<polygon class="orange" points="33 84 248 127 248 222 33 179"></polygon>
+<polygon class="white" points="248 127 308.8 92.04 308.8 187.04 248 222"></polygon>
+<path class="ribs" d="M45 173.4 L45 95.4"></path>
+<path class="ribs" d="M59 176.2 L59 98.2"></path>
+<path class="ribs" d="M73 179 L73 101"></path>
+<path class="ribs" d="M87 181.8 L87 103.8"></path>
+<path class="ribs" d="M101 184.6 L101 106.6"></path>
+<path class="ribs" d="M115 187.4 L115 109.4"></path>
+<path class="ribs" d="M129 190.2 L129 112.2"></path>
+<path class="ribs" d="M143 193 L143 115"></path>
+<path class="ribs" d="M157 195.8 L157 117.8"></path>
+<path class="ribs" d="M171 198.6 L171 120.6"></path>
+<path class="ribs" d="M185 201.4 L185 123.4"></path>
+<path class="ribs" d="M199 204.2 L199 126.2"></path>
+<path class="ribs" d="M213 207 L213 129"></path>
+<path class="ribs" d="M227 209.8 L227 131.8"></path>
+<path class="ribs" d="M241 212.6 L241 134.6"></path>
+<path class="detail" d="M40 174.4 L241 214.6 L241 131.6 L40 91.4 L40 174.4"></path>
+<path class="detail" d="M278.4 200.52 L278.4 113.52"></path>
+<path class="detail" d="M258.4 209.02 L258.4 130.02"></path>
+<path class="detail" d="M297.6 186.48 L297.6 107.48"></path>
+<polygon class="orange" points="263 231 263 156 315 166.4 349 205.2 353 249"></polygon>
+<polygon class="white" points="263 156 323.8 121.04 375.8 131.44 315 166.4"></polygon>
+<polygon class="white" points="315 166.4 375.8 131.44 409.8 170.24 349 205.2"></polygon>
+<polygon class="white" points="349 205.2 409.8 170.24 413.8 214.04 353 249"></polygon>
+<polygon class="ink" points="326.6 169.38 376.2 140.86 399.2 167.46 349.6 195.98"></polygon>
+<polygon class="ink" points="270 165.4 307 172.8 330 199.4 270 187.4"></polygon>
+<path class="detail" d="M269 193.2 L336 206.6 L339 239.2 L269 225.2 L269 193.2"></path>
+<path class="detail" d="M279 204.2 L290 206.4"></path>
+<polygon class="orange" points="358.2 220.46 371.8 212.64 373.8 222.04 360.2 229.86"></polygon>
+<polygon class="orange" points="391.8 201.14 405.4 193.32 407.4 202.72 393.8 210.54"></polygon>
+<path class="detail" d="M377 223.2 L390.6 215.38"></path>
+<polygon class="white" points="341.6 247.58 407.2 209.86 423.2 213.06 357.6 250.78"></polygon>
+<polygon class="ink" points="341.6 247.58 357.6 250.78 357.6 256.78 341.6 253.58"></polygon>
+<polygon class="ink" points="357.6 250.78 423.2 213.06 423.2 219.06 357.6 256.78"></polygon>
+<ellipse class="ink" cx="64.80" cy="209.84" rx="13.94" ry="17"></ellipse>
+<ellipse class="white" cx="64.80" cy="209.84" rx="5.949999999999999" ry="7.31"></ellipse>
+<ellipse class="orange" cx="64.80" cy="209.84" rx="2.04" ry="2.55"></ellipse>
+<ellipse class="ink" cx="197.80" cy="236.44" rx="13.94" ry="17"></ellipse>
+<ellipse class="white" cx="197.80" cy="236.44" rx="5.949999999999999" ry="7.31"></ellipse>
+<ellipse class="orange" cx="197.80" cy="236.44" rx="2.04" ry="2.55"></ellipse>
+<ellipse class="ink" cx="223.80" cy="241.64" rx="13.94" ry="17"></ellipse>
+<ellipse class="white" cx="223.80" cy="241.64" rx="5.949999999999999" ry="7.31"></ellipse>
+<ellipse class="orange" cx="223.80" cy="241.64" rx="2.04" ry="2.55"></ellipse>
+<ellipse class="ink" cx="305.80" cy="258.04" rx="15.579999999999998" ry="19"></ellipse>
+<ellipse class="white" cx="305.80" cy="258.04" rx="6.6499999999999995" ry="8.17"></ellipse>
+<ellipse class="orange" cx="305.80" cy="258.04" rx="2.28" ry="2.85"></ellipse>
+</g></defs><use href="#camion-contenedor"></use></svg>
